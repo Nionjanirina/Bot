@@ -1,0 +1,2 @@
+# Bot
+Createur de strategie 
